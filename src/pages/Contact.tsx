@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { ArrowRight, Mail, Phone, MapPin, Clock, Globe, Share2 } from "lucide-react";
+import { ArrowRight, Mail, Phone, MapPin, Clock } from "lucide-react";
+import { FaFacebookF, FaInstagram, FaLinkedinIn } from "react-icons/fa6";
 import { CTA, DISPLAY, HERO_TEXT_LIGHT, HERO_TEXT_DARK } from "../components/common";
 import { SITE, CONTACT_HOURS } from "../data";
 
@@ -158,6 +159,7 @@ export function Contact({ onNavigate }: { onNavigate: (href: string) => void }) 
             viewport={{ once: true, margin: "-80px" }}
             transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
             className="p-8 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900"
+            id="contact-form"
           >
             <h2 className={`text-2xl md:text-3xl font-bold tracking-tight mb-2 ${HERO_TEXT_LIGHT}`} style={DISPLAY}>
               Send us a message
@@ -267,12 +269,16 @@ export function Contact({ onNavigate }: { onNavigate: (href: string) => void }) 
                 </div>
               </div>
               <div className="flex items-start gap-4 mb-5 last:mb-0">
-                <div className="w-10 h-10 rounded-lg bg-[#1f4fa8]/10 flex items-center justify-center text-[#1f4fa8] shrink-0">
+                <a
+                  href="#contact-form"
+                  aria-label={`Email ${SITE.email}`}
+                  className="w-10 h-10 rounded-lg bg-[#1f4fa8]/10 flex items-center justify-center text-[#1f4fa8] shrink-0 hover:bg-[#1f4fa8]/20 transition-colors"
+                >
                   <Mail className="w-5 h-5" />
-                </div>
+                </a>
                 <div>
                   <h3 className="font-bold text-slate-900 dark:text-white">Email Us</h3>
-                  <a href={`mailto:${SITE.email}`} className="text-slate-600 dark:text-slate-400 hover:text-[#1f4fa8] transition-colors">
+                  <a href="#contact-form" className="text-slate-600 dark:text-slate-400 hover:text-[#1f4fa8] transition-colors">
                     {SITE.email}
                   </a>
                 </div>
@@ -309,9 +315,9 @@ export function Contact({ onNavigate }: { onNavigate: (href: string) => void }) 
               <h2 className="text-2xl font-bold text-slate-900 dark:text-white mb-6">Follow Us</h2>
               <div className="flex gap-4">
                 {[
-                  { href: SITE.facebook, label: "Facebook", Icon: Globe },
-                  { href: SITE.linkedin, label: "LinkedIn", Icon: Share2 },
-                  { href: SITE.instagram, label: "Instagram", Icon: Mail },
+                  { href: SITE.facebook, label: "Facebook", Icon: FaFacebookF },
+                  { href: SITE.linkedin, label: "LinkedIn", Icon: FaLinkedinIn },
+                  { href: SITE.instagram, label: "Instagram", Icon: FaInstagram },
                 ].map(({ href, label, Icon }) => (
                   <a
                     key={label}
@@ -332,13 +338,21 @@ export function Contact({ onNavigate }: { onNavigate: (href: string) => void }) 
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-80px" }}
               transition={{ duration: 0.7, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
-              className="rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-900 h-64 flex flex-col items-center justify-center text-center px-6"
+              className="rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-900"
             >
-              <MapPin className="w-8 h-8 text-[#1f4fa8] mb-3" />
-              <p className="font-semibold text-slate-900 dark:text-white">{SITE.address}</p>
-              <a href={SITE.mapsUrl} target="_blank" rel="noopener noreferrer" className="text-sm text-[#1f4fa8] hover:underline mt-2">
-                Open in Google Maps
-              </a>
+              <iframe
+                src={`https://maps.google.com/maps?q=${encodeURIComponent(SITE.address)}&output=embed`}
+                title={`Map showing ${SITE.address}`}
+                className="w-full h-64 border-0"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
+              <div className="p-5">
+                <p className="font-semibold text-slate-900 dark:text-white">{SITE.address}</p>
+                <a href={SITE.mapsUrl} target="_blank" rel="noopener noreferrer" className="text-sm text-[#1f4fa8] hover:underline mt-2 inline-block">
+                  Open in Google Maps
+                </a>
+              </div>
             </motion.div>
           </div>
         </div>

@@ -1,7 +1,7 @@
 import { useRef, useState } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { ArrowRight, Camera, Film } from "lucide-react";
-import { SectionHeading, CTA, DISPLAY, HERO_TEXT_DARK, HERO_TEXT_LIGHT } from "../components/common";
+import { SectionHeading, StatCounter, CTA, DISPLAY, HERO_TEXT_DARK, HERO_TEXT_LIGHT } from "../components/common";
 import { PRODUCTION_SERVICES, SITE, STATS } from "../data";
 
 const CATEGORY_TILES = [
@@ -64,16 +64,20 @@ export function Productions({ onNavigate }: { onNavigate: (href: string) => void
                 className="text-5xl md:text-7xl font-bold leading-[1.02] tracking-tight mb-6"
                 style={DISPLAY}
               >
-                {"Your One-Stop Creative Studio for Events, Food, Real Estate & More.".split(" ").map((word, i) => (
-                  <motion.span
-                    key={i}
-                    variants={{ hidden: { opacity: 0, y: 40, rotateX: -30 }, show: { opacity: 1, y: 0, rotateX: 0 } }}
-                    transition={{ duration: 0.6, delay: i * 0.08, ease: [0.22, 1, 0.36, 1] }}
-                    className={`inline-block mr-2 ${HERO_TEXT_DARK}`}
-                  >
-                    {word}
-                  </motion.span>
-                ))}
+                <motion.span
+                  variants={{ hidden: { opacity: 0, y: 40, rotateX: -30 }, show: { opacity: 1, y: 0, rotateX: 0 } }}
+                  transition={{ duration: 0.6, delay: 0, ease: [0.22, 1, 0.36, 1] }}
+                  className="block whitespace-nowrap text-[#8fc5ff]"
+                >
+                  Where Vision Meets
+                </motion.span>
+                <motion.span
+                  variants={{ hidden: { opacity: 0, y: 40, rotateX: -30 }, show: { opacity: 1, y: 0, rotateX: 0 } }}
+                  transition={{ duration: 0.6, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
+                  className={`block ${HERO_TEXT_DARK}`}
+                >
+                  Creative Excellence.
+                </motion.span>
               </motion.h1>
 
               <motion.p
@@ -83,7 +87,9 @@ export function Productions({ onNavigate }: { onNavigate: (href: string) => void
                 transition={{ duration: 0.8, delay: 0.4, ease: [0.22, 1, 0.36, 1] }}
                 className="text-lg text-slate-300 mb-10 max-w-lg leading-relaxed"
               >
-                Professional videography and photography that tells your story beautifully.
+                <span className="italic">
+                  From concept to creation, we produce powerful visual experiences that make every story unforgettable.
+                </span>
               </motion.p>
 
               <motion.div
@@ -152,12 +158,14 @@ export function Productions({ onNavigate }: { onNavigate: (href: string) => void
                 </p>
                 <div className="space-y-5">
                   {STATS.slice(0, 3).map((s) => (
-                    <div key={s.label} className="flex items-baseline justify-between gap-4">
-                      <span className="text-3xl font-bold text-white" style={DISPLAY}>
-                        {s.value}
-                      </span>
-                      <span className="text-xs uppercase tracking-[0.18em] text-white/55 text-right">{s.label}</span>
-                    </div>
+                    <StatCounter
+                      key={s.label}
+                      label={s.label}
+                      value={s.value}
+                      compact
+                      valueClassName="text-3xl font-bold text-white"
+                      labelClassName="text-xs uppercase tracking-[0.18em] text-white/55 text-right"
+                    />
                   ))}
                 </div>
                 <div className="mt-8 pt-6 border-t border-white/15 flex items-center justify-between">

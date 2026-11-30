@@ -183,15 +183,14 @@ export function Home({ onNavigate }: { onNavigate: (href: string) => void }) {
                 </p>
                 <div className="space-y-5">
                   {STATS.slice(0, 3).map((s) => (
-                    <div key={s.label} className="flex items-baseline justify-between gap-4">
-                      <span
-                        className="text-3xl font-bold text-white"
-                        style={DISPLAY}
-                      >
-                        {s.value}
-                      </span>
-                      <span className="text-xs uppercase tracking-[0.18em] text-white/55 text-right">{s.label}</span>
-                    </div>
+                    <StatCounter
+                      key={s.label}
+                      label={s.label}
+                      value={s.value}
+                      compact
+                      valueClassName="text-3xl font-bold text-white"
+                      labelClassName="text-xs uppercase tracking-[0.18em] text-white/55 text-right"
+                    />
                   ))}
                 </div>
                 <div className="mt-8 pt-6 border-t border-white/15 flex items-center justify-between">

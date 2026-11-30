@@ -1,15 +1,15 @@
 export const SITE = {
   name: "Orvix Frame Media",
   tagline: "Creativity, strategy, and impact – that's the ORVIX way.",
-  phone: "+1 555 014 2288",
+  phone: "+971 56 812 5802",
   email: "hello@orvixframemedia.com",
-  address: "24 Harbour Street, Studio 3, Lisbon",
-  city: "Lisbon",
+  address: "International City, China Cluster, B12 Building, Flat 210, Dubai, UAE",
+  city: "Dubai",
   founder: "Amara Okafor",
   instagram: "https://instagram.com",
   facebook: "https://facebook.com",
   linkedin: "https://linkedin.com",
-  mapsUrl: "https://maps.google.com/?q=24+Harbour+Street+Lisbon",
+  mapsUrl: "https://maps.google.com/?q=International+City,+China+Cluster,+B12+Building,+Flat+210,+Dubai,+UAE",
 };
 
 export const NAV = [
@@ -250,22 +250,22 @@ export const SERVICES = [
 export const PRODUCTION_SERVICES = [
   {
     title: "Videography",
-    description: "Cinematic video for brands, events, and stories.",
+    description: "We create cinematic videos that bring your brand, events, and stories to life with creativity and professional storytelling.",
     image: "https://images.unsplash.com/photo-1497015289639-54688650d173?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA4NDkzfDB8MXxzZWFyY2h8MXx8dmlkZW9ncmFwaGVyJTIwZmlsbWluZyUyMHdpdGglMjBjYW1lcmF8ZW58MXwwfHx8MTc5NTI3NjE5Nnww&ixlib=rb-4.1.0&q=80&w=1080&credit=sammcghee",
   },
   {
-    title: "Photography",
-    description: "High-end photography for products, people, and places.",
+    title: "Professional Photography",
+    description: "Capturing stunning moments and beautiful details through high-quality photography that leaves a lasting impression.",
     image: "https://picsum.photos/seed/photographer-taking-photos-studio-0/800/600",
   },
   {
     title: "Product Photography",
-    description: "Clean, detailed product shots for e-commerce and catalogs.",
+    description: "Showcase your products with premium visuals, creative lighting, and detailed shots designed to attract customers and elevate your brand.",
     image: "https://images.unsplash.com/photo-1647427854253-b92bb40c9330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA4NDkzfDB8MXxzZWFyY2h8MXx8cHJvZHVjdCUyMHBob3RvZ3JhcGh5JTIwc3R1ZGlvJTIwc2V0dXB8ZW58MXwwfHx8MTc5NTI3NjE5N3ww&ixlib=rb-4.1.0&q=80&w=1080&credit=kobuagency",
   },
   {
     title: "Event Photography & Videography",
-    description: "Coverage of weddings, corporate events, and celebrations.",
+    description: "From weddings to corporate events, we capture every special moment with elegance, creativity, and cinematic quality.",
     image: "https://images.unsplash.com/photo-1542992933-ce75d0187ec1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA4NDkzfDB8MXxzZWFyY2h8MXx8ZXZlbnQlMjBwaG90b2dyYXBoZXIlMjBjYXB0dXJpbmclMjBtb21lbnR8ZW58MXwwfHx8MTc5NTI3NjE5N3ww&ixlib=rb-4.1.0&q=80&w=1080&credit=vmxhu",
   },
 ];

@@ -1,12 +1,13 @@
-import { Globe, Share2, Mail, Phone, MapPin } from "lucide-react";
+import { Mail, Phone, MapPin } from "lucide-react";
+import { FaFacebookF, FaInstagram, FaLinkedinIn } from "react-icons/fa6";
 import { Logo } from "./Logo";
 import { NAV, SITE } from "../data";
 
 export function Footer() {
   const socials = [
-    { href: SITE.facebook, label: "Facebook", Icon: Globe },
-    { href: SITE.linkedin, label: "LinkedIn", Icon: Share2 },
-    { href: SITE.instagram, label: "Instagram", Icon: Mail },
+    { href: SITE.facebook, label: "Facebook", Icon: FaFacebookF },
+    { href: SITE.linkedin, label: "LinkedIn", Icon: FaLinkedinIn },
+    { href: SITE.instagram, label: "Instagram", Icon: FaInstagram },
   ];
 
   return (
@@ -77,13 +78,15 @@ export function Footer() {
                   </a>
                 </div>
               </li>
-              <li className="flex items-start gap-3 text-sm text-slate-600 dark:text-slate-400">
-                <Mail className="w-4 h-4 mt-0.5 shrink-0" />
+              <li>
                 <a
-                  href={`mailto:${SITE.email}`}
-                  className="text-slate-900 dark:text-white font-medium hover:text-[#1f4fa8] transition-colors"
+                  href="/contact#contact-form"
+                  className="flex items-start gap-3 text-sm text-slate-600 dark:text-slate-400 hover:text-[#1f4fa8] transition-colors"
                 >
-                  {SITE.email}
+                  <Mail className="w-4 h-4 mt-0.5 shrink-0" />
+                  <span className="text-slate-900 dark:text-white font-medium hover:text-[#1f4fa8] transition-colors">
+                    {SITE.email}
+                  </span>
                 </a>
               </li>
               <li className="flex items-start gap-3 text-sm text-slate-600 dark:text-slate-400">

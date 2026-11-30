@@ -1,6 +1,16 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ComponentType } from "react";
 import { motion, animate, useInView } from "framer-motion";
-import { ArrowRight, ChevronRight, Globe, Share2, Mail } from "lucide-react";
+import {
+  ArrowRight,
+  ChevronRight,
+  Image,
+  Megaphone,
+  MonitorSmartphone,
+  MousePointerClick,
+  Palette,
+  UsersRound,
+} from "lucide-react";
+import { FaFacebookF, FaInstagram, FaLinkedinIn } from "react-icons/fa6";
 import { SITE } from "../data";
 
 /** Premium display serif used for every title across the site. */
@@ -38,13 +48,23 @@ export function SectionHeading({ title, subtitle }: { title: string; subtitle?: 
 }
 
 export function ServiceCard({ service }: { service: any }) {
+  const icons: Record<string, ComponentType<{ className?: string }>> = {
+    "social-media-marketing": Megaphone,
+    "social-media-management": UsersRound,
+    branding: Palette,
+    ppc: MousePointerClick,
+    "graphic-design": Image,
+    "website-development": MonitorSmartphone,
+  };
+  const Icon = icons[service.key] ?? Megaphone;
+
   return (
     <a
       href={`/${service.key}`}
       className="group block p-6 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-[#1f4fa8]/50 hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
     >
       <div className="w-10 h-10 rounded-xl bg-[#1f4fa8]/10 flex items-center justify-center mb-4 group-hover:bg-[#1f4fa8] transition-colors">
-        <span className="text-[#1f4fa8] group-hover:text-white font-bold text-lg">{service.title.charAt(0)}</span>
+        <Icon className="w-5 h-5 text-[#1f4fa8] group-hover:text-white transition-colors" />
       </div>
       <h3 className="text-lg font-bold text-slate-900 dark:text-white mb-2">{service.title}</h3>
       <p className="text-sm text-slate-600 dark:text-slate-400 mb-4">{service.subtitle}</p>
@@ -55,7 +75,19 @@ export function ServiceCard({ service }: { service: any }) {
   );
 }
 
-export function StatCounter({ label, value }: { label: string; value: string }) {
+export function StatCounter({
+  label,
+  value,
+  compact = false,
+  valueClassName = "",
+  labelClassName = "",
+}: {
+  label: string;
+  value: string;
+  compact?: boolean;
+  valueClassName?: string;
+  labelClassName?: string;
+}) {
   const ref = useRef<HTMLDivElement>(null);
   const seen = useInView(ref, { once: true, margin: "-60px" });
   const target = parseInt(value.replace(/\D/g, ""), 10) || 0;
@@ -73,15 +105,22 @@ export function StatCounter({ label, value }: { label: string; value: string }) 
   }, [seen, target]);
 
   return (
-    <div ref={ref} className="text-center">
+    <div ref={ref} className={compact ? "flex items-baseline justify-between gap-4" : "text-center"}>
       <div
-        className="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white"
+        className={valueClassName || "text-3xl md:text-4xl font-bold text-slate-900 dark:text-white"}
         style={DISPLAY}
       >
         {n}
         {suffix}
       </div>
-      <p className="text-sm text-slate-600 dark:text-slate-400 mt-1 uppercase tracking-wider">{label}</p>
+      <p
+        className={
+          labelClassName ||
+          "text-sm text-slate-600 dark:text-slate-400 mt-1 uppercase tracking-wider"
+        }
+      >
+        {label}
+      </p>
     </div>
   );
 }
@@ -153,9 +192,9 @@ export function CTA({
 
 export function SocialLinks({ desktop = false }: { desktop?: boolean }) {
   const items = [
-    { href: SITE.facebook, label: "Facebook", Icon: Globe },
-    { href: SITE.linkedin, label: "LinkedIn", Icon: Share2 },
-    { href: SITE.instagram, label: "Instagram", Icon: Mail },
+    { href: SITE.facebook, label: "Facebook", Icon: FaFacebookF },
+    { href: SITE.linkedin, label: "LinkedIn", Icon: FaLinkedinIn },
+    { href: SITE.instagram, label: "Instagram", Icon: FaInstagram },
   ];
   return (
     <div className={`flex flex-col gap-3 ${desktop ? "hidden md:flex" : "flex"}`}>

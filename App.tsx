@@ -78,6 +78,18 @@ export default function App() {
     return () => window.removeEventListener("popstate", onNavigate);
   }, []);
 
+  useEffect(() => {
+    const scrollToContactForm = () => {
+      if (window.location.hash === "#contact-form") {
+        document.getElementById("contact-form")?.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    };
+
+    scrollToContactForm();
+    window.addEventListener("hashchange", scrollToContactForm);
+    return () => window.removeEventListener("hashchange", scrollToContactForm);
+  }, [path, mounted]);
+
   const navigate = useCallback((to: string) => {
     window.history.pushState(null, "", to);
     setPath(to);
