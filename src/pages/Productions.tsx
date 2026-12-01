@@ -252,6 +252,7 @@ export function Productions({ onNavigate }: { onNavigate: (href: string) => void
       </section>
 
       <CTA
+        onNavigate={onNavigate}
         title="We Are Social"
         subtitle="Follow us for behind-the-scenes content and latest work."
         buttonText="Follow on Instagram"

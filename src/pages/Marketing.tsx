@@ -324,6 +324,7 @@ export function Marketing({ onNavigate }: { onNavigate: (href: string) => void }
       </section>
 
       <CTA
+        onNavigate={onNavigate}
         title="Ready to grow your social media?"
         subtitle="Book a free discovery call and let's talk about your goals."
         buttonText="Get a Quote"

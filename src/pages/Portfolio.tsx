@@ -240,6 +240,7 @@ export function Portfolio({ onNavigate }: { onNavigate: (href: string) => void }
       <TestimonialCarousel />
 
       <CTA
+        onNavigate={onNavigate}
         title="Ready for your next project?"
         subtitle="Let's capture your story in a way that moves people."
         buttonText="Start a Project"

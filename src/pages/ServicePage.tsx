@@ -150,6 +150,7 @@ export function ServicePage({ onNavigate, params }: { onNavigate: (href: string)
       </section>
 
       <CTA
+        onNavigate={onNavigate}
         title={`When you're ready to grow, ${SITE.city}'s top agency is ready to lead.`}
         subtitle="Book a free discovery call and let's talk about your goals."
         buttonText="Get a Quote"

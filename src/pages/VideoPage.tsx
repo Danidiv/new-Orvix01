@@ -16,7 +16,7 @@ interface VideoPageParams {
   type: string;
 }
 
-export function VideoPage({ params }: { onNavigate: (href: string) => void; params: VideoPageParams }) {
+export function VideoPage({ onNavigate, params }: { onNavigate: (href: string) => void; params: VideoPageParams }) {
   const [open, setOpen] = useState<(typeof VIDEOS)[number] | null>(null);
 
   const videos = VIDEOS.filter((v) => params.type === "all" || v.id === params.type);
@@ -94,6 +94,7 @@ export function VideoPage({ params }: { onNavigate: (href: string) => void; para
       )}
 
       <CTA
+        onNavigate={onNavigate}
         title="Need a video for your brand?"
         subtitle="From concept to final cut, we handle everything."
         buttonText="Get a Quote"

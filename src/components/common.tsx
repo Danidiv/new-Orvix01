@@ -157,11 +157,13 @@ export function CTA({
   subtitle,
   buttonText,
   buttonHref,
+  onNavigate,
 }: {
   title: string;
   subtitle?: string;
   buttonText: string;
   buttonHref: string;
+  onNavigate: (href: string) => void;
 }) {
   return (
     <section className="py-20 border-t border-slate-200 dark:border-slate-800">
@@ -181,6 +183,20 @@ export function CTA({
         {subtitle && <p className="text-slate-600 dark:text-slate-400 text-lg mb-8">{subtitle}</p>}
         <a
           href={buttonHref}
+          onClick={(event) => {
+            if (
+              !buttonHref.startsWith("/") ||
+              event.button !== 0 ||
+              event.metaKey ||
+              event.ctrlKey ||
+              event.shiftKey ||
+              event.altKey
+            ) {
+              return;
+            }
+            event.preventDefault();
+            onNavigate(buttonHref);
+          }}
           className="inline-block bg-[#1f4fa8] text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#1b2a6b] transition-colors"
         >
           {buttonText}

@@ -20,7 +20,7 @@ interface CategoryPageParams {
   key: string;
 }
 
-export function CategoryPage({ params }: { onNavigate: (href: string) => void; params: CategoryPageParams }) {
+export function CategoryPage({ onNavigate, params }: { onNavigate: (href: string) => void; params: CategoryPageParams }) {
   const info = CATEGORY_INFO[params.key] || { title: "Gallery", subtitle: "A curated collection of our work." };
   const count = params.key === "all" ? PORTFOLIO_IMAGES.length : PORTFOLIO_IMAGES.filter((i) => i.category === params.key).length;
 
@@ -46,6 +46,7 @@ export function CategoryPage({ params }: { onNavigate: (href: string) => void; p
       </section>
 
       <CTA
+        onNavigate={onNavigate}
         title="Like what you see?"
         subtitle="Book your own photoshoot or video production today."
         buttonText="Get a Quote"

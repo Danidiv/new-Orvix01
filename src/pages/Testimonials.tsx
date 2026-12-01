@@ -66,6 +66,7 @@ export function Testimonials({ onNavigate }: { onNavigate: (href: string) => voi
       </section>
 
       <CTA
+        onNavigate={onNavigate}
         title="Ready to be our next success story?"
         subtitle="Book a free discovery call and let's talk about your goals."
         buttonText="Get a Quote"

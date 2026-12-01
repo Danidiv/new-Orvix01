@@ -348,6 +348,7 @@ export function Home({ onNavigate }: { onNavigate: (href: string) => void }) {
       <TestimonialCarousel />
 
       <CTA
+        onNavigate={onNavigate}
         title="Let's boost your social media"
         subtitle="Book a free discovery call and we will show you how we can grow your brand online."
         buttonText="Get a Free Quote"

@@ -359,6 +359,7 @@ export function Contact({ onNavigate }: { onNavigate: (href: string) => void }) 
       </section>
 
       <CTA
+        onNavigate={onNavigate}
         title="Ready to work together?"
         subtitle="Let's build something amazing for your brand."
         buttonText="Start a Project"
