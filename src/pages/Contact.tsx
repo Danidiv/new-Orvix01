@@ -74,7 +74,7 @@ export function Contact({ onNavigate }: { onNavigate: (href: string) => void }) 
         <div className="absolute inset-0 z-0">
           <img
             src="https://images.unsplash.com/photo-1620325867502-221cfb5faa5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA4NDkzfDB8MXxzZWFyY2h8MXx8Y3JlYXRpdmUlMjB0ZWFtJTIwcGxhbm5pbmclMjBzdHJhdGVneSUyMHNlc3Npb258ZW58MXwwfHx8MTc5NTUzNDUxNHww&ixlib=rb-4.1.0&q=80&w=1080&credit=brandsandpeople"
-            alt="Orvix Frame Media creative team planning a campaign in the studio"
+            alt="OrvixMedia creative team planning a campaign in the studio"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-slate-950/90 via-slate-950/70 to-slate-950/95" />

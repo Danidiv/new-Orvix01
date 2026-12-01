@@ -71,7 +71,7 @@ export function Footer() {
                 <div>
                   <div className="text-slate-900 dark:text-white font-medium">{SITE.phone}</div>
                   <a
-                    href={`https://wa.me/${SITE.phone.replace(/\D/g, "")}?text=Hi Orvix Frame Media, I'd like to know more`}
+                    href={`https://wa.me/${SITE.phone.replace(/\D/g, "")}?text=Hi OrvixMedia, I'd like to know more`}
                     className="text-[#1f4fa8] hover:underline text-xs"
                   >
                     WhatsApp
@@ -105,7 +105,7 @@ export function Footer() {
         </div>
 
         <div className="border-t border-slate-200 dark:border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-6">
-          <p className="text-xs text-slate-500 dark:text-slate-400">© 2025 Orvix Frame Media. All rights reserved.</p>
+          <p className="text-xs text-slate-500 dark:text-slate-400">© 2025 OrvixMedia. All rights reserved.</p>
           <div className="flex gap-4">
             {socials.map(({ href, label, Icon }) => (
               <a

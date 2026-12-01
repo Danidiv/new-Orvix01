@@ -1,15 +1,15 @@
 export const SITE = {
-  name: "Orvix Frame Media",
+  name: "OrvixMedia",
   tagline: "Creativity, strategy, and impact – that's the ORVIX way.",
   phone: "+971 56 812 5802",
   email: "hello@orvixframemedia.com",
-  address: "International City, China Cluster, B12 Building, Flat 210, Dubai, UAE",
+  address: "International City, China Cluster, B12 Building, Dubai, UAE",
   city: "Dubai",
   founder: "Amara Okafor",
   instagram: "https://instagram.com",
   facebook: "https://facebook.com",
   linkedin: "https://linkedin.com",
-  mapsUrl: "https://maps.google.com/?q=International+City,+China+Cluster,+B12+Building,+Flat+210,+Dubai,+UAE",
+  mapsUrl: "https://maps.google.com/?q=International+City,+China+Cluster,+B12+Building,+Dubai,+UAE",
 };
 
 export const NAV = [
@@ -272,14 +272,14 @@ export const PRODUCTION_SERVICES = [
 
 export const PORTFOLIO_CATEGORIES = [
   { key: "all", label: "All" },
+  { key: "wedding", label: "Wedding" },
   { key: "corporate", label: "Corporate Event" },
+  { key: "birthday", label: "Birthday" },
   { key: "real-estate", label: "Real Estate" },
-  { key: "product", label: "Product" },
   { key: "food", label: "Food" },
+  { key: "product", label: "Product" },
   { key: "yacht", label: "Yacht" },
   { key: "tourism", label: "Tourism" },
-  { key: "birthday", label: "Birthday" },
-  { key: "wedding", label: "Wedding" },
   { key: "maternity", label: "Maternity" },
   { key: "videography", label: "Videography" },
 ];
@@ -302,7 +302,7 @@ const PORTFOLIO_IMAGE_SEED = [
   { id: 14, category: "food", title: "Street Flavors", image: "https://images.unsplash.com/photo-1552912470-ee2e96439539?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA4NDkzfDB8MXxzZWFyY2h8MXx8c3RyZWV0JTIwZm9vZCUyMG1hcmtldCUyMHZpYnJhbnQlMjBkaXNoZXN8ZW58MXwwfHx8MTc5NTI3NjE5OXww&ixlib=rb-4.1.0&q=80&w=1080&credit=thevernon", video: false },
   { id: 15, category: "product", title: "Tech Launch", image: "https://images.unsplash.com/photo-1468495244123-6c6c332eeece?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA4NDkzfDB8MXxzZWFyY2h8MXx8dGVjaCUyMGdhZGdldCUyMHByb2R1Y3QlMjBwaG90b2dyYXBoeXxlbnwxfDB8fHwxNzk1Mjc2MTk5fDA&ixlib=rb-4.1.0&q=80&w=1080&credit=oria_hector", video: false },
 
-  // ── Client work supplied by Orvix Frame Media (Corporate Event category) ──
+  // ── Client work supplied by OrvixMedia (Corporate Event category) ──
   { id: 16, category: "corporate", title: "Corporate Portrait Session", image: "https://gtgxzcrrbbcltihxyddz.supabase.co/storage/v1/object/public/user-images/8c7f36e0-58af-439a-8692-2bf3d3447d5d/0072a6f0-0145-413b-99bd-ba444a06da29/img-1821-900x1600.webp", video: false },
   { id: 17, category: "corporate", title: "Executive Headshot", image: "https://gtgxzcrrbbcltihxyddz.supabase.co/storage/v1/object/public/user-images/8c7f36e0-58af-439a-8692-2bf3d3447d5d/0072a6f0-0145-413b-99bd-ba444a06da29/img-1822-683x969.webp", video: false },
   { id: 18, category: "corporate", title: "Leadership Portrait", image: "https://gtgxzcrrbbcltihxyddz.supabase.co/storage/v1/object/public/user-images/8c7f36e0-58af-439a-8692-2bf3d3447d5d/0072a6f0-0145-413b-99bd-ba444a06da29/img-1820-1080x1349.webp", video: false },
@@ -344,7 +344,7 @@ const PORTFOLIO_IMAGE_SEED = [
   { id: 54, category: "corporate", title: "Team Portrait Wide Shot", image: "https://gtgxzcrrbbcltihxyddz.supabase.co/storage/v1/object/public/user-images/8c7f36e0-58af-439a-8692-2bf3d3447d5d/0072a6f0-0145-413b-99bd-ba444a06da29/img-1784-1200x800.webp", video: false },
   { id: 55, category: "corporate", title: "Corporate Campaign Final Cut", image: "https://gtgxzcrrbbcltihxyddz.supabase.co/storage/v1/object/public/user-images/8c7f36e0-58af-439a-8692-2bf3d3447d5d/0072a6f0-0145-413b-99bd-ba444a06da29/img-1783-1200x846.webp", video: false },
 
-  // ── Wedding work supplied by Orvix Frame Media ──
+  // ── Wedding work supplied by OrvixMedia ──
   { id: 56, category: "wedding", title: "Ceremony at Sunset", image: "https://gtgxzcrrbbcltihxyddz.supabase.co/storage/v1/object/public/user-images/8c7f36e0-58af-439a-8692-2bf3d3447d5d/0072a6f0-0145-413b-99bd-ba444a06da29/img-1758-1067x1600.webp", video: false },
   { id: 57, category: "wedding", title: "Bride's Portrait", image: "https://gtgxzcrrbbcltihxyddz.supabase.co/storage/v1/object/public/user-images/8c7f36e0-58af-439a-8692-2bf3d3447d5d/0072a6f0-0145-413b-99bd-ba444a06da29/img-1757-1067x1600.webp", video: false },
   { id: 58, category: "wedding", title: "Groom's Detail", image: "https://gtgxzcrrbbcltihxyddz.supabase.co/storage/v1/object/public/user-images/8c7f36e0-58af-439a-8692-2bf3d3447d5d/0072a6f0-0145-413b-99bd-ba444a06da29/img-1756-1067x1600.webp", video: false },
@@ -388,7 +388,7 @@ const PORTFOLIO_IMAGE_SEED = [
   // ── Videography — YouTube feature on social media basics ──
   { id: 95, category: "videography", title: "Social Media Basics — Beginner's Guide", image: `https://img.youtube.com/vi/${SOCIAL_MEDIA_VIDEO_ID}/maxresdefault.jpg`, video: true, youtubeId: SOCIAL_MEDIA_VIDEO_ID },
 
-  // ── Food work supplied by Orvix Frame Media ──
+  // ── Food work supplied by OrvixMedia ──
   { id: 96, category: "food", title: "Boiled Rice & Meat", image: "https://gtgxzcrrbbcltihxyddz.supabase.co/storage/v1/object/public/user-images/8c7f36e0-58af-439a-8692-2bf3d3447d5d/0072a6f0-0145-413b-99bd-ba444a06da29/side-view-boiled-rice-meat-cherries-1067x1600.webp", video: false },
   { id: 97, category: "food", title: "Crispy Onion Rings", image: "https://gtgxzcrrbbcltihxyddz.supabase.co/storage/v1/object/public/user-images/8c7f36e0-58af-439a-8692-2bf3d3447d5d/0072a6f0-0145-413b-99bd-ba444a06da29/onion-rings-batter-with-sauce-tomato-1196x1600.webp", video: false },
   { id: 98, category: "food", title: "Chef's Special Plate", image: "https://gtgxzcrrbbcltihxyddz.supabase.co/storage/v1/object/public/user-images/8c7f36e0-58af-439a-8692-2bf3d3447d5d/0072a6f0-0145-413b-99bd-ba444a06da29/img-1845-768x1376.webp", video: false },
@@ -418,7 +418,7 @@ const PORTFOLIO_IMAGE_SEED = [
   { id: 122, category: "food", title: "Garden Salad Table", image: "https://gtgxzcrrbbcltihxyddz.supabase.co/storage/v1/object/public/user-images/8c7f36e0-58af-439a-8692-2bf3d3447d5d/0072a6f0-0145-413b-99bd-ba444a06da29/fresh-vegetable-salad-table-1067x1600.webp", video: false },
   { id: 123, category: "food", title: "Chicken Gardenblue", image: "https://gtgxzcrrbbcltihxyddz.supabase.co/storage/v1/object/public/user-images/8c7f36e0-58af-439a-8692-2bf3d3447d5d/0072a6f0-0145-413b-99bd-ba444a06da29/chicken-gardenblue-with-vegetables-plate-1438x1600.webp", video: false },
 
-  // ── Real Estate work supplied by Orvix Frame Media ──
+  // ── Real Estate work supplied by OrvixMedia ──
   { id: 124, category: "real-estate", title: "Modern Residence", image: "https://gtgxzcrrbbcltihxyddz.supabase.co/storage/v1/object/public/user-images/8c7f36e0-58af-439a-8692-2bf3d3447d5d/0072a6f0-0145-413b-99bd-ba444a06da29/img-1961-1000x1500.webp", video: false },
   { id: 125, category: "real-estate", title: "Luxury Interior", image: "https://gtgxzcrrbbcltihxyddz.supabase.co/storage/v1/object/public/user-images/8c7f36e0-58af-439a-8692-2bf3d3447d5d/0072a6f0-0145-413b-99bd-ba444a06da29/img-1988-1200x1200.webp", video: false },
   { id: 126, category: "real-estate", title: "Property Exterior", image: "https://gtgxzcrrbbcltihxyddz.supabase.co/storage/v1/object/public/user-images/8c7f36e0-58af-439a-8692-2bf3d3447d5d/0072a6f0-0145-413b-99bd-ba444a06da29/img-1967-1000x561.webp", video: false },
@@ -511,7 +511,7 @@ export const TESTIMONIALS = [
     name: "Sarah Jenkins",
     role: "Founder, Bloom & Co.",
     rating: 5,
-    text: "Orvix Frame Media transformed our social presence. Our engagement tripled in two months.",
+    text: "OrvixMedia transformed our social presence. Our engagement tripled in two months.",
     image: "https://picsum.photos/seed/smiling-woman-professional-portrait-0/600/800",
   },
   {
@@ -575,7 +575,7 @@ export const TESTIMONIALS = [
     name: "Fiona Clarke",
     role: "Event Planner, Ever After Weddings",
     rating: 5,
-    text: "Our wedding clients love the highlight films. Orvix Frame Media is our go-to studio.",
+    text: "Our wedding clients love the highlight films. OrvixMedia is our go-to studio.",
     image: "https://picsum.photos/seed/wedding-planner-portrait-0/600/800",
   },
 ];

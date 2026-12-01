@@ -31,7 +31,7 @@ export function About({ onNavigate }: { onNavigate: (href: string) => void }) {
           <motion.img
             style={{ scale: heroScale, y: heroY }}
             src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA4NDkzfDB8MXxzZWFyY2h8MXx8dGVhbSUyYGNvbGxhYm9yYXRpb24lMjBzdHVkaW98ZW58MXwwfHx8MTc5NTI3ODA4M3ww&ixlib=rb-4.1.0&q=80&w=1600&credit=annie"
-            alt="Orvix Frame Media creative team collaborating in the studio"
+            alt="OrvixMedia creative team collaborating in the studio"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-slate-950/90 via-slate-950/60 to-slate-950/95" />
@@ -286,7 +286,7 @@ export function About({ onNavigate }: { onNavigate: (href: string) => void }) {
             >
               <img
                 src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA4NDkzfDB8MXxzZWFyY2h8MXx8YnVzaW5lc3N3b21hbiUyMHBvcnRydGFpdGVufDF8MHx8fDE3OTUyNzgwODR8MA&ixlib=rb-4.1.0&q=80&w=1080&credit=christina"
-                alt="Founder of Orvix Frame Media"
+                alt="Founder of OrvixMedia"
                 className="w-full h-[420px] object-cover rounded-2xl shadow-2xl"
               />
             </motion.div>
@@ -300,13 +300,13 @@ export function About({ onNavigate }: { onNavigate: (href: string) => void }) {
               <div className="flex items-start gap-4">
                 <span className="text-2xl font-bold text-[#1f4fa8]">"</span>
                 <p className="text-slate-600 dark:text-slate-300 leading-relaxed italic">
-                  We started Orvix Frame Media because great brands deserve great stories. Every pixel, every frame,
+                  We started OrvixMedia because great brands deserve great stories. Every pixel, every frame,
                   every post is an opportunity to connect.
                 </p>
               </div>
               <div className="pt-4">
                 <p className="text-sm font-bold text-slate-900 dark:text-white">{SITE.founder}, Founder & CEO</p>
-                <p className="text-xs text-slate-500 dark:text-slate-400 uppercase tracking-wider">Orvix Frame Media</p>
+                <p className="text-xs text-slate-500 dark:text-slate-400 uppercase tracking-wider">OrvixMedia</p>
               </div>
             </div>
           </div>

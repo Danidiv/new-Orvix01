@@ -25,7 +25,7 @@ export function Productions({ onNavigate }: { onNavigate: (href: string) => void
           <motion.img
             style={{ scale: heroScale, y: heroY }}
             src="https://images.unsplash.com/photo-1612544409025-e1f6a56c1152?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA4NDkzfDB8MXxzZWFyY2h8MXx8ZmlsbSUyMHN0dWRpbyUyMGxpZ2h0cyUyMGNhbWVyYXxlbnwxfDB8fHwxNzk1Mjc4MDgzfDA&ixlib=rb-4.1.0&q=80&w=1080&credit=brandsandpeople"
-            alt="Orvix Frame Media production studio"
+            alt="OrvixMedia production studio"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-slate-950/90 via-slate-950/65 to-slate-950/95" />

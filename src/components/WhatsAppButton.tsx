@@ -5,7 +5,7 @@ import { SITE } from "../data";
 export function WhatsAppButton() {
   const [open, setOpen] = useState(false);
   const digits = SITE.phone.replace(/\D/g, "");
-  const url = `https://wa.me/${digits}?text=Hi Orvix Frame Media, I'd like to know more`;
+  const url = `https://wa.me/${digits}?text=Hi OrvixMedia, I'd like to know more`;
 
   return (
     <>
@@ -51,7 +51,7 @@ export function WhatsAppButton() {
             </div>
             <div className="p-4 space-y-3 max-h-[60vh] overflow-y-auto">
               <div className="bg-slate-700 rounded-2xl rounded-tr-none p-3 max-w-[80%] text-slate-200">
-                Hi, welcome to Orvix Frame Media
+                Hi, welcome to OrvixMedia
               </div>
               <div className="bg-slate-700 rounded-2xl rounded-tr-none p-3 max-w-[80%] text-slate-200">
                 Can we help you?

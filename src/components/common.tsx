@@ -34,7 +34,7 @@ export function SectionHeading({ title, subtitle }: { title: string; subtitle?: 
       className="text-center max-w-2xl mx-auto mb-16"
     >
       <span className="inline-block mb-3 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-[#1f4fa8]/10 text-[#1f4fa8] border border-[#1f4fa8]/20">
-        Orvix Frame Media
+        OrvixMedia
       </span>
       <h2
         className={`text-3xl md:text-5xl font-bold tracking-tight mb-4 ${HERO_TEXT_LIGHT}`}

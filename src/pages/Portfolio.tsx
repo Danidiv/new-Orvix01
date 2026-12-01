@@ -47,7 +47,7 @@ export function Portfolio({ onNavigate }: { onNavigate: (href: string) => void }
           <motion.img
             style={{ scale: heroScale, y: heroY }}
             src="/images/portfolio/wedding/IMG_1758.webp"
-            alt="Orvix Frame Media portfolio"
+            alt="OrvixMedia portfolio"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-slate-950/90 via-slate-950/60 to-slate-950/95" />

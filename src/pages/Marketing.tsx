@@ -275,7 +275,7 @@ export function Marketing({ onNavigate }: { onNavigate: (href: string) => void }
 
       <section className="py-20">
         <div className="max-w-6xl mx-auto px-6">
-          <SectionHeading title="Why Orvix Frame Media" subtitle="Trusted by Lisbon's fastest-growing brands." />
+          <SectionHeading title="Why OrvixMedia" subtitle="Trusted by Lisbon's fastest-growing brands." />
           <div className="grid md:grid-cols-3 gap-8">
             {WHY_ORVIX.map((w, i) => (
               <motion.div

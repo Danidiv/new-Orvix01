@@ -111,7 +111,7 @@ export function Lightbox({ images, currentIndex, onClose }: LightboxProps) {
           </p>
           <h2 className="mt-4 text-3xl font-semibold leading-tight sm:text-4xl">{img.title}</h2>
           <p className="mt-5 max-w-lg text-sm leading-7 text-slate-300 sm:text-base">
-            {img.description || "A carefully composed image from the Orvix Frame Media portfolio."}
+            {img.description || "A carefully composed image from the OrvixMedia portfolio."}
           </p>
           <p className="mt-8 text-xs text-slate-500">
             {index + 1} of {images.length}

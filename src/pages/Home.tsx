@@ -69,7 +69,7 @@ export function Home({ onNavigate }: { onNavigate: (href: string) => void }) {
           <motion.img
             style={{ scale: heroScale, y: heroY }}
             src="https://images.unsplash.com/photo-1521737852567-6949f3f9f2b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA4NDkzfDB8MXxzZWFyY2h8MXx8Y3JlYXRpdmUlMjBhZ2VuY3klMjBzdHVkaW8lMjB0ZWFtJTIwd29ya2luZ3xlbnwxfDB8fHwxNzk1NTIwMDA3fDA&ixlib=rb-4.1.0&q=80&w=1080&credit=anniespratt"
-            alt="Orvix Frame Media creative team at work in the studio"
+            alt="OrvixMedia creative team at work in the studio"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-slate-950/90 via-slate-950/65 to-slate-950/95" />
@@ -110,7 +110,7 @@ export function Home({ onNavigate }: { onNavigate: (href: string) => void }) {
                 transition={{ duration: 0.8, delay: 0.4, ease: [0.22, 1, 0.36, 1] }}
                 className="text-lg text-slate-300 mb-10 max-w-lg leading-relaxed"
               >
-                At Orvix Frame Media, we turn strategy into results with bold content, smart targeting, and consistent
+                At OrvixMedia, we turn strategy into results with bold content, smart targeting, and consistent
                 performance.
               </motion.p>
 
@@ -312,7 +312,7 @@ export function Home({ onNavigate }: { onNavigate: (href: string) => void }) {
               className={`text-3xl md:text-5xl font-bold tracking-tight mb-4 ${HERO_TEXT_LIGHT}`}
               style={DISPLAY}
             >
-              Why Orvix Frame Media is trusted by {SITE.city}'s fastest-growing brands
+              Why OrvixMedia is trusted by {SITE.city}'s fastest-growing brands
             </motion.h2>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mb-16">
