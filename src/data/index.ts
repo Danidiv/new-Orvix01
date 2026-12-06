@@ -286,6 +286,72 @@ export const PORTFOLIO_CATEGORIES = [
 
 export const SOCIAL_MEDIA_VIDEO_ID = "nU-IIXBWlS4";
 
+const BIRTHDAY_TITLES = [
+  "A Birthday Fit for Royalty",
+  "A Wish in the Candlelight",
+  "The Candlelit Birthday Wish",
+  "A Little Birthday Dream",
+  "Celebrating Her in Style",
+  "Cake, Friends and Candlelight",
+  "A Birthday Toast at Golden Hour",
+  "Laughter Around the Cake",
+  "Cheers to Another Year",
+  "Friends, Lights and Birthday Nights",
+  "Candles and Quiet Wishes",
+  "A Beautiful Day to Celebrate",
+  "Party Hats and Best Friends",
+  "Two Sweet to Forget",
+  "A Colorful Little Celebration",
+  "A Father's Love, Captured",
+  "A Proud Dad and His Little One",
+  "A Family Moment in Warm Light",
+  "Celebrating Our Little One",
+  "A Birthday Full of Wonder",
+  "Growing Together, One Year at a Time",
+  "One Year of Little Moments",
+  "A Family's First Birthday",
+  "A Year of Love and Laughter",
+  "One Candle, a Lifetime of Love",
+  "A Mother's Birthday Embrace",
+  "A Soft, Joyful Birthday",
+  "A Day of Color and Smiles",
+  "Birthday Hugs and Happy Hearts",
+  "A Cherished Family Celebration",
+  "Our Little One's First Year",
+];
+
+const PRODUCT_TITLES = [
+  "Fragrance in Crimson",
+  "A Scent Among the Wild",
+  "Bold Fragrance, Dramatic Mood",
+  "Golden Hour Fragrance",
+  "Earth, Ember and Essence",
+  "Desert Bloom",
+  "Everyday Skincare, Elevated",
+  "Wildwood, Beautifully Bottled",
+  "A Drop of Radiance",
+  "Clean Beauty Essentials",
+  "Fresh Care, Modern Form",
+  "Minimal Skincare, Maximum Clarity",
+  "Sculpted in White",
+  "Soft-Tone Sneaker Study",
+  "Lightweight Comfort in Motion",
+  "Everyday Sneakers, Refined",
+  "A Step Above",
+  "Street Style in Motion",
+  "Classic Leather, Modern Craft",
+  "Polished Leather, Timeless Form",
+  "Beauty Essentials in Soft Light",
+  "Everyday Glamour, Thoughtfully Styled",
+  "Colourful Beauty, Playful Composition",
+  "Pretty in Pink",
+  "Warm Glow, Beautifully Bottled",
+  "Berry-Toned Beauty",
+  "A Fresh Pop of Colour",
+  "Pink, Polished and Playful",
+  "Soft Hues, Modern Beauty",
+];
+
 const PORTFOLIO_IMAGE_SEED = [
   { id: 1, category: "wedding", title: "Eternal Moments", image: "https://images.unsplash.com/photo-1763105358968-fbf009067cda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA4NDkzfDB8MXxzZWFyY2h8MXx8d2VkZGluZyUyMGNvdXBsZSUyMG91dGRvb3IlMjBwb3J0cmFpdHxlbnwxfDB8fHwxNzk1Mjc2MTk3fDA&ixlib=rb-4.1.0&q=80&w=1080&credit=muresan113", video: false },
   { id: 2, category: "corporate", title: "Brand Summit", image: "https://images.unsplash.com/photo-1762968274962-20c12e6e8ecd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA4NDkzfDB8MXxzZWFyY2h8MXx8Y29ycG9yYXRlJTIwY29uZmVyZW5jZSUyMHN0YWdlfGVufDF8MHx8fDE3OTUyNzYxOTd8MA&ixlib=rb-4.1.0&q=80&w=1080&credit=carlosgil83", video: false },
@@ -459,6 +525,33 @@ const PORTFOLIO_IMAGE_SEED = [
   { id: 161, category: "real-estate", title: "Property Highlight", image: "https://gtgxzcrrbbcltihxyddz.supabase.co/storage/v1/object/public/user-images/8c7f36e0-58af-439a-8692-2bf3d3447d5d/0072a6f0-0145-413b-99bd-ba444a06da29/img-1969-1199x677.webp", video: false },
   { id: 162, category: "real-estate", title: "Staircase Detail", image: "https://gtgxzcrrbbcltihxyddz.supabase.co/storage/v1/object/public/user-images/8c7f36e0-58af-439a-8692-2bf3d3447d5d/0072a6f0-0145-413b-99bd-ba444a06da29/img-1980-897x1600.webp", video: false },
   { id: 163, category: "real-estate", title: "Real Estate Showcase", image: "https://gtgxzcrrbbcltihxyddz.supabase.co/storage/v1/object/public/user-images/8c7f36e0-58af-439a-8692-2bf3d3447d5d/0072a6f0-0145-413b-99bd-ba444a06da29/img-1949-1080x1080.webp", video: false },
+  ...[
+    "IMG_2186.JPG", "IMG_2187.JPG", "IMG_2188.JPG", "IMG_2189.JPG", "IMG_2190.JPG", "IMG_2191.JPG",
+    "IMG_2193.JPG", "IMG_2194.JPG", "IMG_2195.JPG", "IMG_2196.JPG", "IMG_2197.JPG", "IMG_2198.JPG",
+    "IMG_2199.JPG", "IMG_2200.JPG", "IMG_2201.JPG", "IMG_2202.JPG", "IMG_2203.JPG", "IMG_2204.JPG",
+    "IMG_2205.JPG", "IMG_2206.JPG", "IMG_2207.jpg", "IMG_2208.JPG", "IMG_2209.JPG", "IMG_2210.JPG",
+    "IMG_2211.JPG", "IMG_2212.jpg", "IMG_2213.JPG", "IMG_2214.JPG", "IMG_2215.JPG", "IMG_2216.JPG",
+    "IMG_2217.jpg",
+  ].map((image, index) => ({
+    id: 164 + index,
+    category: "birthday",
+    title: BIRTHDAY_TITLES[index],
+    image: `/images/portfolio/birthday/${image}`,
+    video: false,
+  })),
+  ...[
+    "IMG_2112.JPG", "IMG_2113.JPG", "IMG_2114.JPG", "IMG_2115.JPG", "IMG_2116.JPG", "IMG_2117.JPG",
+    "IMG_2118.JPG", "IMG_2119.JPG", "IMG_2120.JPG", "IMG_2121.JPG", "IMG_2122.JPG", "IMG_2123.JPG",
+    "IMG_2124.JPG", "IMG_2125.JPG", "IMG_2126.JPG", "IMG_2127.JPG", "IMG_2128.JPG", "IMG_2129.JPG",
+    "IMG_2130.JPG", "IMG_2131.JPG", "IMG_2177.JPG", "IMG_2178.JPG", "IMG_2179.JPG", "IMG_2180.JPG",
+    "IMG_2181.JPG", "IMG_2182.JPG", "IMG_2183.JPG", "IMG_2184.JPG", "IMG_2185.JPG",
+  ].map((image, index) => ({
+    id: 195 + index,
+    category: "product",
+    title: PRODUCT_TITLES[index],
+    image: `/images/portfolio/product/${image}`,
+    video: false,
+  })),
 ];
 
 function getLocalPortfolioImage(image: string, category: string) {
@@ -478,17 +571,20 @@ function getLocalPortfolioImage(image: string, category: string) {
 
 const localizedPortfolioImages = PORTFOLIO_IMAGE_SEED.map((item) => ({
   ...item,
-  image: item.id >= 16 && item.id !== 95 ? getLocalPortfolioImage(item.image, item.category) : item.image,
+  image:
+    item.id >= 16 && item.id !== 95 && !item.image.startsWith("/images/")
+      ? getLocalPortfolioImage(item.image, item.category)
+      : item.image,
 }));
 
 const PORTFOLIO_DESCRIPTIONS: Record<string, string> = {
   corporate: "A polished portrait or event moment that puts people and purpose in focus, with a confident professional finish.",
   "real-estate": "An inviting look at a property's design, light, and spaces, captured to bring its character into focus.",
-  product: "Carefully considered product imagery that brings form, finish, and fine details to the forefront.",
+  product: "A refined showcase of fragrance, skincare, beauty, and footwear, styled with thoughtful lighting and crisp detail to bring each product's character to life.",
   food: "A vibrant food photograph celebrating the ingredients, textures, and presentation behind each dish.",
   yacht: "A cinematic glimpse of life on the water, framed to capture the yacht's character and sense of escape.",
   tourism: "A sense of place, captured through the colour, atmosphere, and details that make a destination memorable.",
-  birthday: "A joyful celebration captured in colour and detail, preserving the energy of a special day.",
+  birthday: "From candlelit cake moments and lively toasts to tender family portraits, each frame preserves the colour, laughter, and closeness that make a birthday unforgettable.",
   wedding: "A heartfelt moment from a wedding story, captured with an elegant eye for emotion and atmosphere.",
   maternity: "A warm, intimate portrait celebrating the anticipation and connection of a growing family.",
   videography: "A moving story shaped by thoughtful framing and pacing, bringing each moment to life.",
